@@ -21,7 +21,7 @@ SHA-256 and install when the game is closed (Settings > Foreman itself).
 | File | SHA-256 | VirusTotal |
 |---|---|---|
 | `Foreman-1.3.2.zip` (3,569,449 bytes) | `141d3a51585a5c6798763a25f03348b78cf6070b69dadde41fbb156e31d359ec` | scan in progress |
-| `ForemanSetup.exe` inside it (1218048 bytes) | `f1dce9f74be55016786a72f553e15a78ea21cf7672581ab6d983caedce304893` | scan in progress |
+| `ForemanSetup.exe` inside it (1,218,048 bytes) | `f1dce9f74be55016786a72f553e15a78ea21cf7672581ab6d983caedce304893` | scan in progress |
 
 The scan results of each version are added here when they are done; 1.1.1's were 2 / 66 (zip) and 4 / 69 (setup),
 all heuristic or machine-learning flags (Google, Ikarus, Microsoft "Wacatac.B!ml", SecureAge), with false-positive
